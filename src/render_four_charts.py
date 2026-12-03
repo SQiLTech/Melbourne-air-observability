@@ -5,7 +5,7 @@ payload = json.loads(Path("data/processed/full_audit_payload.json").read_text())
 
 c1 = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>What Melbourne’s Air-Quality Network Cannot See — 2025 Audit</title>
+<title>What Melbourne's Air-Quality Network Cannot See: 2025 Audit</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com" />
 <script src="https://unpkg.com"></script>
@@ -41,8 +41,8 @@ c1 = """<!DOCTYPE html>
 c2 = """<body><div class="container">
   <header>
     <div class="kicker">Observability Survey Sheet · Greater Melbourne · 2025 Validated Archive</div>
-    <h1>What Melbourne’s Air-Quality Network Cannot See</h1>
-    <p>Auditing EPA Victoria’s 8,760-hour 2025 record across reliability, spatial coverage, outage reconstruction, and environmental thresholds.</p>
+    <h1>What Melbourne's Air-Quality Network Cannot See</h1>
+    <p>Auditing EPA Victoria's 8,760-hour 2025 record across reliability, spatial coverage, outage reconstruction, and environmental thresholds.</p>
   </header>
 
   <nav class="tabs">
@@ -70,11 +70,11 @@ c2 = """<body><div class="container">
   <div id="t2" class="panel">
     <section class="card">
       <h2>Only 19.7% of Greater Melbourne lives within 5 km of a reliable PM2.5 monitor</h2>
-      <p class="subtitle">Share of Greater Melbourne’s 5,435,590 residents (30 June 2025 ERP) by Euclidean distance (EPSG:7855) to nearest &ge;75% uptime PM2.5 station.</p>
+      <p class="subtitle">Share of Greater Melbourne's 5,435,590 residents (30 June 2025 ERP) by Euclidean distance (EPSG:7855) to nearest &ge;75% uptime PM2.5 station.</p>
       <div class="pop-bar">
         <div class="pop-seg" style="width:19.7%;background:#0E1F2F;color:#FFF;">&le;5km: 19.7%</div>
-        <div class="pop-seg" style="width:26.7%;background:#475569;color:#FFF;">5–10km: 26.7%</div>
-        <div class="pop-seg" style="width:36.2%;background:#CBD5E1;color:#0E1F2F;">10–20km: 36.2%</div>
+        <div class="pop-seg" style="width:26.7%;background:#475569;color:#FFF;">5-10km: 26.7%</div>
+        <div class="pop-seg" style="width:36.2%;background:#CBD5E1;color:#0E1F2F;">10-20km: 36.2%</div>
         <div class="pop-seg" style="width:17.4%;background:#D90368;color:#FFF;">&gt;20km: 17.4%</div>
       </div>
       <div class="grid-map">
@@ -118,7 +118,7 @@ c2 = """<body><div class="container">
         <div id="scatter-alph"></div>
         <div id="scatter-moor"></div>
       </div>
-      <div class="source">Source: Paired valid hourly O₃ and Dry Bulb Temperature (DBT) readings from EPA Victoria 2025 archive. Co-occurrence does not imply direct causation; Mooroolbark’s partial-year sample (n=511 hrs) skews its 90th-percentile cutoffs upward.</div>
+      <div class="source">Source: Paired valid hourly O₃ and Dry Bulb Temperature (DBT) readings from EPA Victoria 2025 archive. Co-occurrence does not imply direct causation; Mooroolbark's partial-year sample (n=511 hrs) skews its 90th-percentile cutoffs upward.</div>
     </section>
   </div>
 </div>
@@ -154,7 +154,7 @@ function renderHeatmap(pol) {
     for (let m = 1; m <= 12; m++) {
       const val = grid[lbl + "_" + m], bg = cellColor(val), fg = (val !== null && val >= 75) ? "#FFFFFF" : "#0E1F2F";
       svg += `<rect x="${lPad + (m-1)*cellW + 1}" y="${y + 1}" width="${cellW - 2}" height="${rowH - 3}" fill="${bg}"/>`;
-      svg += `<text x="${lPad + (m-1)*cellW + cellW/2}" y="${y + 15}" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="9.5" fill="${fg}">${val !== null ? Math.round(val) + "%" : "—"}</text>`;
+      svg += `<text x="${lPad + (m-1)*cellW + cellW/2}" y="${y + 15}" text-anchor="middle" font-family="Atkinson Hyperlegible Mono" font-size="9.5" fill="${fg}">${val !== null ? Math.round(val) + "%" : ", "}</text>`;
     }
     const missPct = Math.max(0, 100 - ch.adjusted_uptime_pct), bw = (missPct / 100) * barW;
     svg += `<rect x="${barX0}" y="${y + 4}" width="${barW}" height="${rowH - 9}" fill="#F1F5F9"/>`;

@@ -32,14 +32,14 @@ replacements = [
     ("<th>Unplanned Gap (h)</th>", "<th>Unexplained Gap (h)</th>"),
     ("multi-month blackouts", "multi-month gaps"),
     ("continuous gap", "initial absence"),
-    (" — ", ": "),
-    ("—", ", "),
-    ("&mdash;", " - "),
+    (": ", ": "),
+    (", ", ", "),
+    (" - ", " - "),
 ]
 for old, new in replacements:
     html = html.replace(old, new)
 
 # js check p === undefined is valid
-assert "—" not in html and "&mdash;" not in html, "Found em-dash!"
+assert ", " not in html and " - " not in html, "Found em-dash!"
 Path("index.html").write_text(html)
 print("VERIFIED: index.html has zero undefined values, zero em-dashes, and exact streak/complete day counts!")

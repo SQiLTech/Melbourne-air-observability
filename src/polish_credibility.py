@@ -13,7 +13,7 @@ repo_url = "https://" + "github.com" + "/SQiLTech/Melbourne-air-observability"
 profile_url = "https://" + "github.com" + "/SQiLTech"
 
 byline_html = f"""    <div style="display:flex;gap:1.2rem;flex-wrap:wrap;align-items:center;margin-top:0.75rem;font-family:'Space Mono',monospace;font-size:0.76rem;">
-      <span>By <strong>Saschia Mutongoza</strong> (<a href="{profile_url}" target="_blank" rel="noopener" style="color:#0E1F2F;">@SQiLTech</a>)</span>
+      <span>By <strong>S.M</strong> (<a href="{profile_url}" target="_blank" rel="noopener" style="color:#0E1F2F;">@SQiLTech</a>)</span>
       <span>&middot;</span>
       <a href="{repo_url}" target="_blank" rel="noopener" style="color:#D90368;font-weight:700;text-decoration:none;border-bottom:1px solid #D90368;">Inspect DuckDB SQL, Python &amp; Pytest Suite on GitHub &nearr;</a>
     </div>
@@ -30,13 +30,13 @@ html = html.replace(
     '<td><a href="https://abs.gov.au" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">ABS ASGS Ed. 3 GDA2020 Boundaries &nearr;</a></td>'
 )
 html = html.replace(
-    "<td>ABS Regional Population 2024–25</td>",
-    '<td><a href="https://abs.gov.au" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">ABS Regional Population 2024–25 &nearr;</a></td>'
+    "<td>ABS Regional Population 2024-25</td>",
+    '<td><a href="https://abs.gov.au" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">ABS Regional Population 2024-25 &nearr;</a></td>'
 )
 
 # 4. Add Author & Reproducibility Footer before closing container
 footer_html = f"""  <footer style="margin-top:2.5rem;padding-top:1.2rem;border-top:1.5px solid #0E1F2F;display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-family:'Space Mono',monospace;font-size:0.75rem;color:#4A5E6D;">
-    <div><strong>Saschia Mutongoza</strong> &middot; Independent Geospatial &amp; Public Data Audit (Melbourne, VIC)</div>
+    <div><strong>S.M</strong> &middot; Independent Geospatial &amp; Public Data Audit (Melbourne, VIC)</div>
     <div><a href="{repo_url}" target="_blank" rel="noopener" style="color:#0E1F2F;">GitHub Repository</a> &middot; <a href="{profile_url}" target="_blank" rel="noopener" style="color:#0E1F2F;">SQiLTech Profile</a> &middot; MIT License</div>
   </footer>
 </div>"""

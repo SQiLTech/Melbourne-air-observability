@@ -5,7 +5,7 @@ payload = json.loads(Path("data/processed/full_audit_payload.json").read_text())
 
 p1 = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>What Melbourne’s Air-Quality Network Cannot See — 2025 Audit</title>
+<title>What Melbourne's Air-Quality Network Cannot See: 2025 Audit</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com" />
 <script src="https://unpkg.com"></script>
@@ -51,8 +51,8 @@ p1 = """<!DOCTYPE html>
 p2 = """<body><div class="container">
   <header>
     <div class="kicker">Observability Survey Sheet · Greater Melbourne · 2025 Validated Archive</div>
-    <h1>What Melbourne’s Air-Quality Network Cannot See</h1>
-    <p>Auditing EPA Victoria’s 8,760-hour 2025 record at the <strong>site × pollutant × hour</strong> level reveals multi-month channel blackouts, outer-suburb monitoring deserts, and systematic peak underestimation during outages.</p>
+    <h1>What Melbourne's Air-Quality Network Cannot See</h1>
+    <p>Auditing EPA Victoria's 8,760-hour 2025 record at the <strong>site × pollutant × hour</strong> level reveals multi-month channel blackouts, outer-suburb monitoring deserts, and systematic peak underestimation during outages.</p>
   </header>
 
   <nav class="tabs">
@@ -65,7 +65,7 @@ p2 = """<body><div class="container">
   <div id="t1" class="panel active">
     <section class="card">
       <h2>Footscray failed the 75% uptime benchmark across every criteria pollutant in 2025</h2>
-      <p class="subtitle">White track indicates normal operation (&ge;18 valid hrs/day); hatched magenta marks unplanned blackouts (&ge;6 missing hrs/day); grey marks scheduled winter O₃ switch-offs (May–Sep).</p>
+      <p class="subtitle">White track indicates normal operation (&ge;18 valid hrs/day); hatched magenta marks unplanned blackouts (&ge;6 missing hrs/day); grey marks scheduled winter O₃ switch-offs (May-Sep).</p>
       <div class="controls" id="strip-filters">
         <button class="btn active" data-pol="ALL">All Channels (19)</button>
         <button class="btn" data-pol="PM2.5">PM2.5</button>
@@ -114,7 +114,7 @@ p2 = """<body><div class="container">
     </div>
     <section class="card">
       <h2>Reliability Threshold Sensitivity Analysis (PM2.5)</h2>
-      <p class="subtitle">How Greater Melbourne’s qualifying station count and population-weighted mean distance shift when tightening the uptime cutoff from 50% to 95%.</p>
+      <p class="subtitle">How Greater Melbourne's qualifying station count and population-weighted mean distance shift when tightening the uptime cutoff from 50% to 95%.</p>
       <div id="sens-table"></div>
     </section>
   </div>
@@ -131,7 +131,7 @@ p2 = """<body><div class="container">
   <div id="t4" class="panel">
     <section class="card">
       <h2>Methodology, Limitations &amp; Cryptographic Provenance</h2>
-      <p><strong>1. Uptime &amp; Gap Taxonomy:</strong> Each station channel is evaluated against a complete 8,760-hour 2025 calendar spine. Because EPA Victoria’s annual DataVic extract omits invalid/missing rows rather than storing NULLs, absent timestamps are classified into <em>seasonal switch-off</em> (winter O₃ equipment shutdowns, May–Sep), <em>announced maintenance</em>, or <em>unplanned outage</em>.</p>
+      <p><strong>1. Uptime &amp; Gap Taxonomy:</strong> Each station channel is evaluated against a complete 8,760-hour 2025 calendar spine. Because EPA Victoria's annual DataVic extract omits invalid/missing rows rather than storing NULLs, absent timestamps are classified into <em>seasonal switch-off</em> (winter O₃ equipment shutdowns, May-Sep), <em>announced maintenance</em>, or <em>unplanned outage</em>.</p>
       <p><strong>2. Spatial Projection &amp; Distance Check:</strong> All GDA2020 geographic geometries (<code>EPSG:7844</code>) are transformed into projected GDA2020 / MGA Zone 55 (<code>EPSG:7855</code>) in DuckDB Spatial so distances are computed in metres, verified via automated <code>pytest</code> checks between fixed Flinders Street and Footscray station coordinates.</p>
       <p><strong>3. Honest Limitations:</strong> Regulatory compliance monitors measure ambient neighbourhood air rather than individual personal exposure. Data completeness does not guarantee calibration accuracy, and straight-line Euclidean distances across Port Phillip Bay are noted where applicable.</p>
       <table>
@@ -139,7 +139,7 @@ p2 = """<body><div class="container">
         <tbody>
           <tr><td>EPA Victoria 2025 Hourly Averages</td><td>Validated 2026-07-13</td><td>CC BY 4.0</td><td class="mono">c3981abd...392c456c</td></tr>
           <tr><td>ABS ASGS Ed. 3 GDA2020 Boundaries</td><td>SA2_2021_AUST_GDA2020</td><td>CC BY 4.0</td><td class="mono">449ba92c...4fca6fee</td></tr>
-          <tr><td>ABS Regional Population 2024–25</td><td>Released 2026-03-31</td><td>CC BY 4.0</td><td class="mono">f35d0ca0...1f6a0a8</td></tr>
+          <tr><td>ABS Regional Population 2024-25</td><td>Released 2026-03-31</td><td>CC BY 4.0</td><td class="mono">f35d0ca0...1f6a0a8</td></tr>
         </tbody>
       </table>
     </section>

@@ -5,7 +5,7 @@ payload = json.loads(Path("data/processed/report_payload.json").read_text())
 
 part1 = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>What Melbourne’s Air-Quality Network Cannot See — 2025 Audit</title>
+<title>What Melbourne's Air-Quality Network Cannot See: 2025 Audit</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <style>
   :root { --bg: #F6F8F7; --surface: #FFFFFF; --ink: #0E1F2F; --muted: #4A5E6D; --rule: #D5DFDA; --magenta: #D90368; --seasonal: #CBD5E1; }
@@ -39,8 +39,8 @@ part1 = """<!DOCTYPE html>
 part2 = """<body><div class="container">
   <header>
     <div class="kicker">Observability Survey Sheet · Greater Melbourne · 2025 Validated Archive</div>
-    <h1>What Melbourne’s Air-Quality Network Cannot See</h1>
-    <p>Auditing EPA Victoria’s 8,760-hour 2025 record at the <strong>site × pollutant × hour</strong> level reveals channel-specific blackouts across inner-west industrial corridors and outer-ring growth suburbs.</p>
+    <h1>What Melbourne's Air-Quality Network Cannot See</h1>
+    <p>Auditing EPA Victoria's 8,760-hour 2025 record at the <strong>site × pollutant × hour</strong> level reveals channel-specific blackouts across inner-west industrial corridors and outer-ring growth suburbs.</p>
   </header>
   <section class="card">
     <h2>Footscray failed the 75% uptime benchmark across every criteria pollutant in 2025</h2>
@@ -61,7 +61,7 @@ part2 = """<body><div class="container">
   </section>
   <div class="grid-2">
     <section class="card">
-      <h2>Fast-growing outer corridors sit 23–50 km from a reliable monitor</h2>
+      <h2>Fast-growing outer corridors sit 23-50 km from a reliable monitor</h2>
       <p class="subtitle">Top 10 Greater Melbourne SA2s ranked by population-weighted distance (Residents × km) to nearest &ge;75% uptime station.</p>
       <div class="controls" id="bar-filters">
         <button class="btn active" data-pol="PM2.5">PM2.5</button>
@@ -69,16 +69,16 @@ part2 = """<body><div class="container">
         <button class="btn" data-pol="O3">O3</button>
       </div>
       <div id="bar-chart"></div>
-      <div class="source">Source: ABS ASGS Ed. 3 GDA2020 SA2 centroids projected to EPSG:7855 + ABS Regional Population 2024–25 (30 June 2025 ERP).</div>
+      <div class="source">Source: ABS ASGS Ed. 3 GDA2020 SA2 centroids projected to EPSG:7855 + ABS Regional Population 2024-25 (30 June 2025 ERP).</div>
     </section>
     <section class="card">
-      <h2>Spatial interpolation misses 34–35% of elevated PM2.5 during outages</h2>
+      <h2>Spatial interpolation misses 34-35% of elevated PM2.5 during outages</h2>
       <p class="subtitle">Leave-one-out Inverse Distance Weighting (IDW) benchmark across Greater Melbourne stations in 2025.</p>
       <ul class="stat-list">
         <li><strong>Footscray Real-Gap Reconstruction:</strong><br><span class="mono fail">34.0% MAPE</span> on elevated hours (&ge;5 &mu;g/m³) · <span class="mono">2.80 &mu;g/m³</span> overall MAE (<span class="mono">n = 1,518</span> valid hrs).</li>
         <li><strong>Box Hill Real-Gap Reconstruction:</strong><br><span class="mono fail">35.4% MAPE</span> on elevated hours (&ge;5 &mu;g/m³) · <span class="mono">3.18 &mu;g/m³</span> overall MAE (<span class="mono">n = 6,397</span> valid hrs).</li>
         <li><strong>Controlled 7-Day Peak Blackout (May 2025):</strong><br>Underestimated maximum hourly PM2.5 by <span class="mono fail">+17.87 &mu;g/m³</span> at Brighton and <span class="mono fail">+9.69 &mu;g/m³</span> at Melbourne CBD.</li>
-        <li><strong>Compound Heat + Ozone Distortion:</strong><br>Alphington recorded <span class="mono">495 hrs (6.02%)</span> of co-occurring &ge;90th-percentile O₃ &amp; temperature, whereas Mooroolbark’s outage skewed its thresholds to <span class="mono">40.0 ppb</span> and <span class="mono">31.68 °C</span>.</li>
+        <li><strong>Compound Heat + Ozone Distortion:</strong><br>Alphington recorded <span class="mono">495 hrs (6.02%)</span> of co-occurring &ge;90th-percentile O₃ &amp; temperature, whereas Mooroolbark's outage skewed its thresholds to <span class="mono">40.0 ppb</span> and <span class="mono">31.68 °C</span>.</li>
       </ul>
       <div class="source">Source: DuckDB spatial &amp; temporal audit of EPA Victoria 2025 validated observations (EPSG:7855).</div>
     </section>

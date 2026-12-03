@@ -20,7 +20,7 @@ scripts = "\n".join(re.findall(r'<script>.*?</script>', html, re.S))
 
 new_page = f"""<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>What Melbourne’s Air-Quality Network Cannot See — 2025 Audit</title>
+<title>What Melbourne's Air-Quality Network Cannot See: 2025 Audit</title>
 <link href="https://googleapis.com" rel="stylesheet">
 <style>
   :root {{ --bg: #F4F6F5; --surface: #FFFFFF; --ink: #0E1F2F; --muted: #4A5E6D; --rule: #D5DFDA; --magenta: #D90368; }}
@@ -89,8 +89,8 @@ new_page = f"""<!DOCTYPE html>
   <aside class="rail">
     <div>
       <div class="kicker">Greater Melbourne · 2025 Audit</div>
-      <h1>What Melbourne’s Air-Quality Network Cannot See</h1>
-      <p class="rail-desc">An hourly observability, spatial coverage, and outage-bias audit of EPA Victoria’s 2025 monitoring network.</p>
+      <h1>What Melbourne's Air-Quality Network Cannot See</h1>
+      <p class="rail-desc">An hourly observability, spatial coverage, and outage-bias audit of EPA Victoria's 2025 monitoring network.</p>
       <nav class="nav-stack">
         <button class="tab active" data-tab="t0">00 · Research Overview</button>
         <button class="tab" data-tab="t1">01 · Network Reliability</button>

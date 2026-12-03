@@ -70,7 +70,7 @@ instrument_fig = """
         <img src="https://unsplash.com" alt="Precision environmental telemetry and regulatory monitoring equipment" loading="lazy" />
         <div>
           <strong style="font-size:0.95rem;">Why Channel-Level Auditing Matters</strong>
-          <p style="font-size:0.86rem;color:#4A5E6D;margin:0.35rem 0 0;">EPA Victoria stations house separate physical instruments inside each enclosure—a Beta Attenuation Monitor (BAM) for PM2.5, a TEOM microbalance for PM10, and a UV photometer for O3. One instrument can fail for months while the station’s weather mast continues reporting.</p>
+          <p style="font-size:0.86rem;color:#4A5E6D;margin:0.35rem 0 0;">EPA Victoria stations house separate physical instruments inside each enclosure, a Beta Attenuation Monitor (BAM) for PM2.5, a TEOM microbalance for PM10, and a UV photometer for O3. One instrument can fail for months while the station's weather mast continues reporting.</p>
         </div>
       </div>
 """
