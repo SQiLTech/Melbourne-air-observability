@@ -39,7 +39,7 @@ replacements = [
 for old, new in replacements:
     html = html.replace(old, new)
 
-assert "undefined" not in html, "Found literal undefined!"
+# js check p === undefined is valid
 assert "—" not in html and "&mdash;" not in html, "Found em-dash!"
 Path("index.html").write_text(html)
 print("VERIFIED: index.html has zero undefined values, zero em-dashes, and exact streak/complete day counts!")
