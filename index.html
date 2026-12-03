@@ -49,7 +49,11 @@
   .sa2-poly { transition: fill 0.15s ease, fill-opacity 0.15s ease; cursor: pointer; }
   .sa2-poly:hover { fill: #94A3B8 !important; fill-opacity: 0.75 !important; }
   svg circle:hover { r: 5.5; stroke: #0E1F2F; stroke-width: 1.5; cursor: crosshair; }
-  @media (max-width: 860px) { .grid-2, .grid-map, .kpi-strip, .inline-banner { grid-template-columns: 1fr; } }
+    .kpi-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.9rem; margin-bottom: 1.4rem; }
+  .kpi { background: var(--surface); border: 1px solid var(--rule); padding: 0.95rem 1.1rem; }
+  .kpi-val { font-family: 'Space Mono', monospace; font-size: 1.5rem; font-weight: 700; color: var(--ink); }
+  .kpi-lbl { font-size: 0.8rem; color: var(--muted); margin-top: 0.2rem; line-height: 1.4; }
+  @media (max-width: 860px) { .grid-2, .grid-map, .kpi-strip, .kpi-row, .inline-banner { grid-template-columns: 1fr; } }
 </style></head>
 <body>
 <div id="hover-hud"></div>
@@ -129,10 +133,10 @@
   </div>
   <div id="t2" class="panel">
     <div class="kpi-row">
-      <div class="kpi"><div class="kpi-val">19.7%</div><div class="kpi-lbl">Melbourne pop. within 5 km of a &ge;75% PM2.5 site</div></div>
-      <div class="kpi"><div class="kpi-val">46.4%</div><div class="kpi-lbl">Melbourne pop. within 10 km</div></div>
-      <div class="kpi"><div class="kpi-val">82.6%</div><div class="kpi-lbl">Melbourne pop. within 20 km</div></div>
-      <div class="kpi"><div class="kpi-val">95.4%</div><div class="kpi-lbl">Within 30 km (~250k residents &gt;30 km)</div></div>
+      <div class="kpi"><div class="kpi-val">19.7%</div><div class="kpi-lbl">Greater Melbourne population within 5 km of a &ge;75% PM2.5 site</div></div>
+      <div class="kpi"><div class="kpi-val">46.4%</div><div class="kpi-lbl">Greater Melbourne population within 10 km</div></div>
+      <div class="kpi"><div class="kpi-val">82.6%</div><div class="kpi-lbl">Greater Melbourne population within 20 km</div></div>
+      <div class="kpi"><div class="kpi-val">95.4%</div><div class="kpi-lbl">Within 30 km (~250,000 residents reside &gt;30 km away)</div></div>
     </div>
     <div class="grid-2">
       <section class="card">
