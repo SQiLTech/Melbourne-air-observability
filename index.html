@@ -66,8 +66,8 @@
   </header>
 
   <figure class="editorial-figure">
-    <img src="assets/images/melbourne_airshed.jpg" alt="Melbourne urban airshed and Yarra River basin" />
-    <figcaption class="editorial-caption">Greater Melbourne urban airshed (Yarra Valley basin): dispersion across inner industrial corridors and outer growth suburbs requires continuous multi-site particulate monitoring.</figcaption>
+    <img src="assets/images/melbourne_airshed.jpeg" alt="Melbourne urban airshed and Yarra River basin" />
+    <figcaption class="editorial-caption">Greater Melbourne urban airshed (Yarra Valley basin): dispersion across inner industrial corridors and outer growth suburbs requires continuous multi-site particulate monitoring. Photo: S. Mutongoza (CC BY 4.0).</figcaption>
   </figure>
 
   <section class="card" style="background:#FAFBFB;border-left:4px solid #0E1F2F;">
@@ -96,10 +96,10 @@
 
   <div id="t1" class="panel active">
     <div class="inline-banner">
-      <img src="assets/images/melbourne_airshed.jpg" alt="Atmospheric monitoring equipment" />
+      <img src="assets/images/aqm_station.jpeg" alt="Outdoor air quality monitoring station enclosure" />
       <div>
         <strong>Why Channel-Level Auditing Matters</strong>
-        <p style="font-size:0.86rem;color:#4A5E6D;margin:0.3rem 0 0;">EPA Victoria enclosures house separate physical instruments—a Beta Attenuation Monitor (BAM) for PM2.5, a TEOM microbalance for PM10, and a UV photometer for O3. One sensor can fail for months while the station’s weather mast continues reporting.</p>
+        <p style="font-size:0.86rem;color:#4A5E6D;margin:0.3rem 0 0;">EPA Victoria enclosures house separate physical instruments—a Beta Attenuation Monitor (BAM) for PM2.5, a TEOM microbalance for PM10, and a UV photometer for O3. One sensor can have months of missing rows while the station’s weather mast continues reporting. Photo: S. Mutongoza (CC BY 4.0).</p>
       </div>
     </div>
     
@@ -115,7 +115,7 @@
       <div style="display:flex;gap:1.2rem;font-size:0.84rem;margin-bottom:0.8rem;flex-wrap:wrap;">
         <span><i class="swatch valid"></i>Valid day (&ge;18h)</span>
         <span><i class="swatch seasonal"></i>Seasonal O₃ switch-off</span>
-        <span><i class="swatch gap"></i>Unplanned gap (&ge;6h missing)</span>
+        <span><i class="swatch gap"></i>Unexplained gap (&ge;6h missing)</span>
       </div>
       <div id="strip-chart"></div>
       <div class="source">Source: EPA Victoria 2025 Validated Hourly Averages (DataVic, CC BY 4.0). 75% represents an analyst-chosen annual completeness benchmark; stations with zero published rows for a pollutant in 2025 cannot be detected from the observations extract alone.</div>
@@ -606,15 +606,15 @@
   <div id="t4" class="panel">
     <section class="card">
       <h2>Methodology, Limitations &amp; Cryptographic Provenance</h2>
-      <p><strong>1. Completeness &amp; Gap Taxonomy:</strong> Each station channel is evaluated against a complete 8,760-hour 2025 calendar spine. Because EPA Victoria’s annual DataVic extract omits missing/unvalidated rows rather than storing NULLs, absent hours are audited as unexplained gaps. While EPA documentation notes winter ozone switch-offs in parts of the network, inspection of 2025 monthly O₃ counts showed year-round operation across 5 of 6 Melbourne O₃ sites (with Footscray starting May 2025 and Mooroolbark stopping March 2025), so raw annual completeness (valid hours / 8,760) is reported without seasonal denominator inflation. Historical maintenance notices were not archived in 2025, motivating our live snapshot workflow.</p>
+      <p><strong>1. Completeness &amp; Gap Taxonomy:</strong> Each station channel is evaluated against a complete 8,760-hour 2025 calendar spine. Because EPA Victoria’s annual DataVic extract omits missing/unvalidated rows rather than storing NULLs, absent hours are audited as unexplained gaps. While EPA documentation notes winter ozone switch-offs in parts of the network, inspection of 2025 monthly O₃ counts showed year-round operation across 4 of 6 Melbourne O₃ sites (with Footscray starting May 2025 and Mooroolbark stopping March 2025), so raw annual completeness (valid hours / 8,760) is reported without seasonal denominator inflation. Historical maintenance notices were not archived in 2025, motivating our live snapshot workflow.</p>
       <p><strong>2. Spatial Projection &amp; Distance Check:</strong> All GDA2020 geographic geometries (<code>EPSG:7844</code>) are transformed into projected GDA2020 / MGA Zone 55 (<code>EPSG:7855</code>) in DuckDB Spatial so distances are computed in metres, verified via automated <code>pytest</code> checks between fixed Flinders Street and Footscray station coordinates.</p>
       <p><strong>3. Honest Limitations:</strong> Regulatory compliance monitors measure ambient neighbourhood air rather than individual personal exposure. Data completeness does not guarantee calibration accuracy, and straight-line Euclidean distances across Port Phillip Bay are noted where applicable.</p>
       <table>
         <thead><tr><th>Dataset</th><th>Release / Version</th><th>Licence</th><th>SHA-256 Checksum</th></tr></thead>
         <tbody>
           <tr><td><a href="https://data.vic.gov.au" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">EPA Victoria 2025 Hourly Averages (DataVic) &nearr;</a></td><td>Validated 2026-07-13 (DataVic listing updated 2026-08-19)</td><td>CC BY 4.0</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">c3981abdffcee913c4e414855350ada646a1cc9ec160981f99bab99b392c456c</td></tr>
-          <tr><td><a href="https://abs.gov.au" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">ABS ASGS Ed. 3 GDA2020 Boundaries &nearr;</a></td><td>SA2_2021_AUST_GDA2020</td><td>CC BY 4.0</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">449ba92c9eacc59f8d3b6bd02a6c49b30cdc850634ac1f9ad50bb1454fca6fee</td></tr>
-          <tr><td><a href="https://abs.gov.au" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">ABS Regional Population 2024–25 &nearr;</a></td><td>Released 2026-03-31</td><td>CC BY 4.0</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">f35d0ca0caaf70b0933871747210e62ac3ff5f7ab7fb4876c92bb1f6e1f6a0a8</td></tr>
+          <tr><td><a href="https://abs.gov.au/access-and-downloads/digital-boundary-files" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">ABS ASGS Ed. 3 GDA2020 Boundaries &nearr;</a></td><td>SA2_2021_AUST_GDA2020</td><td>CC BY 4.0</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">449ba92c9eacc59f8d3b6bd02a6c49b30cdc850634ac1f9ad50bb1454fca6fee</td></tr>
+          <tr><td><a href="https://abs.gov.au/access-and-downloads/digital-boundary-files" target="_blank" rel="noopener" style="color:#0E1F2F;font-weight:600;">ABS Regional Population 2024–25 &nearr;</a></td><td>Released 2026-03-31</td><td>CC BY 4.0</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">f35d0ca0caaf70b0933871747210e62ac3ff5f7ab7fb4876c92bb1f6e1f6a0a8</td></tr>
         </tbody>
       </table>
     </section>
@@ -667,8 +667,8 @@ function renderBars(pol) {
   document.getElementById("bar-chart").innerHTML = svg + `</svg>`;
 }
 
-document.getElementById("streak-table").innerHTML = `<table><thead><tr><th>Station</th><th>Channel</th><th>Adj. Uptime</th><th>Unplanned Gap (h)</th><th>Longest Streak</th><th>Complete 24h Days</th></tr></thead><tbody>` +
-  DATA.uptime.map(u => `<tr><td>${u.location_name}</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.parameter_name}</td><td class="mono ${u.meets_75pct_benchmark ? '' : 'fail'}">${u.adjusted_uptime_pct.toFixed(1)}%</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.unplanned_gap_hours}</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.max_gap_days} days</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.complete_days} / 365</td></tr>`).join("") + `</tbody></table>`;
+document.getElementById("streak-table").innerHTML = `<table><thead><tr><th>Station</th><th>Channel</th><th>Adj. Uptime</th><th>Unexplained Gap (h)</th><th>Longest Streak</th><th>Complete 24h Days</th></tr></thead><tbody>` +
+  DATA.uptime.map(u => `<tr><td>${u.location_name}</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.parameter_name}</td><td class="mono ${u.meets_75pct_benchmark ? '' : 'fail'}">${u.adjusted_uptime_pct.toFixed(1)}%</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.unexplained_gap_hours}</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.max_gap_days} days</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${u.complete_days} / 365</td></tr>`).join("") + `</tbody></table>`;
 
 document.getElementById("sens-table").innerHTML = `<table><thead><tr><th>Uptime Threshold</th><th>Qualifying Metro PM2.5 Sites</th><th>Pop-Weighted Mean Distance</th><th>Max SA2 Distance</th></tr></thead><tbody>` +
   DATA.sensitivity.map(s => `<tr><td class="mono" style="font-size:0.74rem;word-break:break-all;">&ge; ${s.threshold_pct}%</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${s.qualifying_metro_sites}</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${s.pop_weighted_mean_km} km</td><td class="mono" style="font-size:0.74rem;word-break:break-all;">${s.max_sa2_km} km</td></tr>`).join("") + `</tbody></table>`;
